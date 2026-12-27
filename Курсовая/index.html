@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Турнирный Портал — Главная</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">🏆 ТурнирныйПортал</a>
+            <nav class="nav" id="nav">
+                <a href="index.html" class="active">Главная</a>
+                <a href="tournaments.html">Турниры</a>
+                <a href="create.html">Создать турнир</a>
+                <a href="register.html" id="authLink">Регистрация</a>
+                <a href="contact.html">Контакты</a>
+            </nav>
+            <button class="burger" id="burger">☰</button>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="container">
+            <h1>Участвуй в турнирах и побеждай</h1>
+            <p>Платформа для организации и проведения турниров по киберспорту, спорту и настольным играм.</p>
+            <div class="hero-buttons">
+                <a href="tournaments.html" class="btn btn-primary">Смотреть турниры</a>
+                <a href="register.html" class="btn btn-outline">Стать участником</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="features container">
+        <h2 class="section-title">Почему мы?</h2>
+        <div class="features-grid">
+            <div class="feature-card">
+                <div class="feature-icon">⚡</div>
+                <h3>Быстрая регистрация</h3>
+                <p>Создай аккаунт за пару минут — и участвуй в любых турнирах.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">📊</div>
+                <h3>Прозрачные результаты</h3>
+                <p>Таблицы, сетки и статистика матчей в реальном времени.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🎯</div>
+                <h3>Разные дисциплины</h3>
+                <p>Киберспорт, шахматы, настольные игры — найдите своё.</p>
+            </div>
+            <div class="feature-card">
+                <div class="feature-icon">🛡️</div>
+                <h3>Честная игра</h3>
+                <p>Античит-система, судейство и защита от недобросовестных участников.</p>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats">
+        <div class="container stats-grid">
+            <div class="stat-item"><span class="stat-number" id="stat1">0</span><span>турниров</span></div>
+            <div class="stat-item"><span class="stat-number" id="stat2">0</span><span>участников</span></div>
+            <div class="stat-item"><span class="stat-number" id="stat3">0</span><span>призовых мест</span></div>
+            <div class="stat-item"><span class="stat-number" id="stat4">0</span><span>дисциплин</span></div>
+        </div>
+    </section>
+
+    <section class="cta-section container">
+        <div class="cta-card">
+            <div>
+                <h2>Готовы испытать себя?</h2>
+                <p>Присоединяйтесь к тысячам игроков — регистрация занимает меньше минуты.</p>
+            </div>
+            <a href="register.html" class="btn btn-primary">Начать сейчас →</a>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container"><p>© 2026 ТурнирныйПортал. Все права защищены.</p></div>
+    </footer>
+
+    <script src="js/storage.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
